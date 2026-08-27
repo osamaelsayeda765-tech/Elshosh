@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Love ❤️</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+
+<body>
+
+
+    <!-- =========================
+         القلوب المتحركة
+    ========================== -->
+
+    <div class="hearts"></div>
+
+
+
+    <!-- =========================
+         شاشة القفل
+    ========================== -->
+
+    <section id="lockScreen">
+
+
+        <div class="love-title">
+            ❤️ Love ❤️
+        </div>
+
+
+        <div class="gift-icon">
+            🎁
+        </div>
+
+
+        <h1>
+            افتحي الهدية
+        </h1>
+
+
+        <p>
+            عندي حاجة صغيرة مخصوص ليكي ❤️
+        </p>
+
+
+        <div class="password-box">
+
+
+            <input
+                type="password"
+                id="password"
+                placeholder="Password"
+                onkeydown="if(event.key === 'Enter') unlock()"
+            >
+
+
+            <button onclick="unlock()">
+                UNLOCK ❤️
+            </button>
+
+
+        </div>
+
+
+        <p id="error"></p>
+
+
+    </section>
+
+
+
+    <!-- =========================
+         الهدية بعد فتح الباسورد
+    ========================== -->
+
+    <section id="giftContent">
+
+
+        <div class="love-title">
+            ❤️ Love ❤️
+        </div>
+
+
+
+        <!-- =========================
+             رسالة الحب
+        ========================== -->
+
+        <div class="message">
+
+
+            <div class="letter-decoration top">
+                ♥
+            </div>
+
+
+            <h2 id="typingText"></h2>
+
+
+            <div class="letter-line">
+                ❤️ ✦ ❤️ ✦ ❤️
+            </div>
+
+
+            <p id="secondText"></p>
+
+
+            <div class="letter-decoration bottom">
+                ♥
+            </div>
+
+
+        </div>
+
+
+
+        <!-- =========================
+             الصور
+        ========================== -->
+
+        <div class="photo-section">
+
+
+            <h2>
+                📸 صور مخصوص ليكي ❤️
+            </h2>
+
+
+            <p class="photo-subtitle">
+                شوية ذكريات مخصوص عشانك
+            </p>
+
+
+
+            <div class="photo-gallery">
+
+
+                <!-- =====================
+                     التورتة - أول صورة
+                ====================== -->
+
+                <div class="photo-card cake-card">
+
+
+                    <div class="tape"></div>
+
+
+                    <img
+                        src="cake.png"
+                        alt="Happy Birthday Ya Shosho"
+                    >
+
+
+                    <span class="photo-heart">
+                        ❤️
+                    </span>
+
+
+                </div>
+
+
+
+                <!-- =====================
+                     صورة couple
+                ====================== -->
+
+                <div class="photo-card photo-left">
+
+
+                    <div class="tape"></div>
+
+
+                    <img
+                        src="couple.jpg"
+                        alt="ذكريات جميلة"
+                    >
+
+
+                    <span class="photo-heart">
+                        💕
+                    </span>
+
+
+                </div>
+
+
+
+                <!-- =====================
+                     صورة beach
+                ====================== -->
+
+                <div class="photo-card photo-right">
+
+
+                    <div class="tape"></div>
+
+
+                    <img
+                        src="beach.jpg"
+                        alt="ذكرى جميلة"
+                    >
+
+
+                    <span class="photo-heart">
+                        💗
+                    </span>
+
+
+                </div>
+
+
+            </div>
+
+
+
+            <p class="photo-note">
+                كل صورة فيها ذكرى حلوة ❤️
+            </p>
+
+
+        </div>
+
+
+
+        <!-- =========================
+             الأغنية
+        ========================== -->
+
+        <div class="music-section">
+
+
+            <h2>
+                🎵 أغنية ليكي
+            </h2>
+
+
+            <div class="music-card">
+
+
+                <div class="music-icon">
+                    🎵
+                </div>
+
+
+                <div class="music-info">
+
+
+                    <strong>
+                        روقي ليكي ❤️
+                    </strong>
+
+
+                    <span>
+                        Tamally Ma'ak
+                    </span>
+
+
+                </div>
+
+
+
+                <audio
+                    id="music"
+                    controls
+                    preload="auto"
+                >
+
+
+                    <source
+                        src="02.Tamally_Maak.mp3"
+                        type="audio/mpeg"
+                    >
+
+
+                    المتصفح بتاعك لا يدعم تشغيل الصوت.
+
+
+                </audio>
+
+
+            </div>
+
+
+        </div>
+
+
+
+    </section>
+
+
+
+    <!-- =========================
+         JavaScript
+    ========================== -->
+
+    <script src="script.js"></script>
+
+
+</body>
+
+</html>
